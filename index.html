@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مصنع سالم للشنط الحريمي | كتالوج الجملة</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo.jpg">
+<meta name="theme-color" content="#1a0b24">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120819;--panel:#1d0f28;--panel2:#26143a;--line:#3a2450;--gold:#e8b94a;--gold2:#f6d77e;--text:#f6eefb;--muted:#b6a3c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Cairo',sans-serif;padding-bottom:90px}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1200px;margin:auto;padding:0 18px}
+.top{background:linear-gradient(90deg,var(--gold),var(--gold2));color:#1a0b24;text-align:center;font-weight:800;font-size:13px;padding:7px}
+header{position:sticky;top:0;z-index:40;background:rgba(18,8,25,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:70px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:46px;height:46px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
+.brand b{font-size:18px;line-height:1.2}.brand small{display:block;color:var(--gold);font-size:12px;font-weight:600}
+.mode{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:30px;padding:4px}
+.mode button{background:none;border:none;color:var(--muted);padding:8px 16px;border-radius:30px;font-weight:800;font-size:14px}
+.mode button.on{background:var(--gold);color:#1a0b24}
+.hero{padding:60px 0 40px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:3px;font-size:13px}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.25;margin:14px 0}
+.hero h1 span{background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:17px;line-height:1.9;max-width:520px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(90deg,var(--gold),var(--gold2));color:#1a0b24;border:none;font-weight:800;padding:14px 30px;border-radius:40px;font-size:16px;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(232,185,74,.25)}
+.btn.ghost{background:none;color:var(--text);border:1px solid var(--line)}
+.cta{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.hero-img{position:relative;aspect-ratio:1;border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.hero-img img{width:100%;height:100%;object-fit:cover;transition:opacity .5s}
+.hero-img .sw{position:absolute;bottom:16px;right:16px;left:16px;display:flex;gap:8px;justify-content:center;background:rgba(18,8,25,.75);backdrop-filter:blur(6px);padding:10px;border-radius:30px}
+.dot{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.4);cursor:pointer;transition:.2s}
+.dot.on{border-color:var(--gold);transform:scale(1.15)}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:10px 0 50px}
+.perk{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.perk b{display:block;color:var(--gold);font-size:22px}.perk span{color:var(--muted);font-size:13px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:60px}
+.how div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;gap:14px;align-items:center}
+.how i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#1a0b24;display:grid;place-items:center;font-weight:800;flex-shrink:0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+.sec-head h2{font-size:34px}.sec-head h2 span{color:var(--gold)}
+.sec-head p{color:var(--muted)}
+.note{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:14px;color:var(--gold2);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-4px);border-color:#5a3a78}
+.card.sel{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.pic{position:relative;aspect-ratio:1;overflow:hidden;cursor:zoom-in}
+.pic img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .pic img{transform:scale(1.06)}
+.code{position:absolute;top:12px;right:12px;background:rgba(18,8,25,.8);color:var(--gold);font-weight:800;font-size:12px;padding:4px 10px;border-radius:20px}
+.stock{position:absolute;top:12px;left:12px;background:#2bb673;color:#fff;font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px}
+.body h4{font-size:16px;display:flex;align-items:center;gap:8px}
+.body h4 .c{width:14px;height:14px;border-radius:50%;border:1px solid rgba(255,255,255,.3)}
+.prices{display:flex;justify-content:space-between;background:var(--bg);border-radius:12px;padding:8px 12px;font-size:13px}
+.prices div{text-align:center}.prices span{color:var(--muted);display:block}.prices b{font-size:16px}
+.prices .w b{color:var(--gold)}
+.qty{display:flex;align-items:center;justify-content:space-between;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px}
+.qty button{width:40px;height:40px;border-radius:10px;border:none;background:var(--panel2);color:var(--text);font-size:20px;font-weight:800}
+.qty button.plus{background:var(--gold);color:#1a0b24}
+.qty b{font-size:18px}
+.quick{display:flex;gap:6px}
+.quick button{flex:1;background:none;border:1px dashed var(--line);color:var(--muted);border-radius:10px;padding:6px;font-weight:700;font-size:12px}
+.quick button:hover{border-color:var(--gold);color:var(--gold)}
+.bar{position:fixed;bottom:0;left:0;right:0;z-index:50;background:rgba(29,15,40,.97);backdrop-filter:blur(10px);border-top:1px solid var(--gold);transform:translateY(110%);transition:.35s}
+.bar.show{transform:none}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:78px}
+.bar .sum b{color:var(--gold);font-size:22px}.bar .sum span{color:var(--muted);font-size:13px;display:block}
+.tagm{display:inline-block;font-size:11px;font-weight:800;padding:2px 10px;border-radius:20px;margin-right:6px;background:#2bb673;color:#fff}
+.tagm.r{background:var(--panel2);color:var(--gold2)}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(4px);z-index:60;display:none}
+.ov.show{display:block}
+.sheet{position:fixed;left:50%;bottom:0;transform:translate(-50%,105%);width:min(620px,100vw);max-height:92vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:24px 24px 0 0;z-index:70;transition:.35s;padding:24px}
+.sheet.show{transform:translate(-50%,0)}
+.sheet h3{font-size:22px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center}
+.x{background:var(--bg);border:1px solid var(--line);color:var(--text);width:38px;height:38px;border-radius:50%;font-size:18px}
+.line{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.line img{width:56px;height:56px;border-radius:10px;object-fit:cover}
+.line div{flex:1}.line span{color:var(--muted);font-size:13px}
+.tot{display:flex;justify-content:space-between;font-size:18px;font-weight:800;margin:14px 0}.tot b{color:var(--gold)}
+.form{display:grid;gap:10px;margin:14px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--text);padding:13px 14px;border-radius:12px;font-family:inherit;font-size:15px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+.full{width:100%}
+.done{text-align:center;padding:10px 0;display:grid;gap:12px;justify-items:center}
+.ck{width:76px;height:76px;border-radius:50%;background:var(--gold);color:#1a0b24;font-size:38px;font-weight:800;display:grid;place-items:center}
+.onum{font-family:'Playfair Display',serif;font-size:28px;color:var(--gold)}
+.wa{background:#25D366;color:#fff}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.show{display:flex}.lb img{max-width:100%;max-height:90vh;border-radius:16px}
+footer{border-top:1px solid var(--line);margin-top:70px;padding:40px 0;color:var(--muted);text-align:center;line-height:2}
+footer b{color:var(--text)}
+.toast{position:fixed;top:20px;left:50%;transform:translate(-50%,-150%);background:var(--gold);color:#1a0b24;font-weight:800;padding:12px 24px;border-radius:30px;z-index:90;transition:.3s}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr;padding-top:30px}.hero-img{order:-1}
+ .grid{grid-template-columns:1fr 1fr;gap:10px}.perks{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}
+ .body{padding:10px}.body h4{font-size:14px}.prices{padding:6px 8px;font-size:12px}.prices b{font-size:14px}
+ .qty button{width:34px;height:34px}.brand small{display:none}.mode button{padding:7px 10px;font-size:12px}
+ .sec-head h2{font-size:26px}.bar .wrap{height:72px}.bar .btn{padding:12px 18px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="top">شحن لكل محافظات مصر  |  أسعار جملة خاصة للتجار  |  تشكيلة ألوان كاملة</div>
+<header><div class="wrap nav">
+ <div class="brand"><img src="img/logo.jpg" alt=""><div><b>مصنع سالم</b><small>لتصنيع وتجارة الشنط الحريمي</small></div></div>
+ <div class="mode"><button id="mW" class="on" onclick="setMode('w')">تاجر جملة</button><button id="mR" onclick="setMode('r')">قطاعي</button></div>
+</div></header>
+
+<div class="wrap">
+ <section class="hero">
+  <div>
+   <div class="eyebrow">SALEM BAGS FACTORY - الإسكندرية</div>
+   <h1>كتالوج شنط <span>المصنع</span><br>بأسعار الجملة</h1>
+   <p>اختار الموديلات والألوان والكميات اللي محتاجها من مكان واحد، وابعت طلبك للمصنع مباشرة على الواتساب. من غير ما تستنى صور ولا أسعار.</p>
+   <div class="cta"><a href="#catalog" class="btn">تصفح الكتالوج</a><a class="btn ghost" id="waTop" target="_blank">كلم المصنع</a></div>
+  </div>
+  <div class="hero-img"><img id="heroImg" src="img/b2.jpg" alt=""><div class="sw" id="heroSw"></div></div>
+ </section>
+
+ <div class="perks">
+  <div class="perk"><b>+89K</b><span>متابع على الصفحة</span></div>
+  <div class="perk"><b>7</b><span>ألوان للموديل</span></div>
+  <div class="perk"><b>6 قطع</b><span>أقل كمية للجملة</span></div>
+  <div class="perk"><b>24 ساعة</b><span>تأكيد الطلب</span></div>
+ </div>
+
+ <div class="how">
+  <div><i>1</i><span>اختار الألوان والكمية من الكتالوج</span></div>
+  <div><i>2</i><span>اكتب اسمك واسم محلك والعنوان</span></div>
+  <div><i>3</i><span>الطلب يوصل المصنع على الواتساب، ونأكدلك</span></div>
+ </div>
+
+ <section id="catalog">
+  <div class="sec-head">
+   <div><h2>موديل <span>S-101</span> هاند باج كروكو</h2><p>جلد لامع بجيب أمامي كروكو، سوستة وإكسسوار دهبي، ومعاها حزام كتف.</p></div>
+   <div class="note" id="note"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+ </section>
+</div>
+
+<footer><div class="wrap">
+ <b>مصنع سالم لتصنيع وتجارة الشنط الحريمي</b><br>الإسكندرية  |  واتساب: 01221135751<br>
+ <a href="https://www.facebook.com/salembagsfactory/" target="_blank" style="color:var(--gold)">صفحة الفيسبوك</a>
+</div></footer>
+
+<div class="bar" id="bar"><div class="wrap">
+ <div class="sum"><span id="barInfo"></span><b id="barTotal"></b></div>
+ <button class="btn" onclick="openSheet()">مراجعة وإرسال الطلب</button>
+</div></div>
+
+<div class="ov" id="ov" onclick="closeAll()"></div>
+<div class="sheet" id="sheet"></div>
+<div class="lb" id="lb" onclick="this.classList.remove('show')"><img id="lbImg" alt=""></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const WA="201221135751", MIN=6, PR={r:650,w:450};
+const P=[
+ {id:"b2",n:"كاميل",c:"#c9955a"},{id:"b3",n:"هافان",c:"#c06a26"},{id:"b4",n:"بني غامق",c:"#3b2420"},
+ {id:"b5",n:"أوف وايت ودهبي",c:"#e9dcc2"},{id:"b6",n:"أحمر",c:"#a3122b"},{id:"b7",n:"أبيض",c:"#f2f0ea"},{id:"b8",n:"أسود",c:"#111"}
+];
+let mode="w", q=JSON.parse(localStorage.getItem("sb_q")||"{}");
+const $=i=>document.getElementById(i), fmt=n=>n.toLocaleString("ar-EG")+" ج.م";
+const totalQty=()=>Object.values(q).reduce((a,b)=>a+b,0);
+const isW=()=>mode==="w"&&totalQty()>=MIN;
+const unit=()=>isW()?PR.w:PR.r;
+
+function setMode(m){mode=m;$("mW").classList.toggle("on",m==="w");$("mR").classList.toggle("on",m==="r");render()}
+function render(){
+ $("note").textContent=mode==="w"?`سعر الجملة ${PR.w} ج.م للقطعة لما الطلب يكون ${MIN} قطع أو أكتر (ممكن تجمع ألوان مختلفة)`:`سعر القطاعي ${PR.r} ج.م للقطعة`;
+ $("grid").innerHTML=P.map((p,i)=>`<div class="card ${q[p.id]?"sel":""}">
+  <div class="pic" onclick="zoom('${p.id}')"><span class="code">S-101-${i+1}</span><span class="stock">متاح</span><img src="img/${p.id}.jpg" alt=""></div>
+  <div class="body">
+   <h4><span class="c" style="background:${p.c}"></span>${p.n}</h4>
+   <div class="prices"><div class="w"><span>جملة</span><b>${PR.w}</b></div><div><span>قطاعي</span><b>${PR.r}</b></div></div>
+   <div class="qty"><button class="plus" onclick="ch('${p.id}',1)">+</button><b>${q[p.id]||0}</b><button onclick="ch('${p.id}',-1)">−</button></div>
+   ${mode==="w"?`<div class="quick"><button onclick="ch('${p.id}',6)">+6</button><button onclick="ch('${p.id}',12)">+12 دستة</button></div>`:""}
+  </div></div>`).join("");
+ const t=totalQty();
+ $("bar").classList.toggle("show",t>0);
+ $("barInfo").innerHTML=`${t} قطعة ${isW()?'<span class="tagm">سعر جملة</span>':`<span class="tagm r">قطاعي</span>`}${mode==="w"&&!isW()?` - ضيف ${MIN-t} قطع وتاخد سعر الجملة`:""}`;
+ $("barTotal").textContent=fmt(t*unit());
+ localStorage.setItem("sb_q",JSON.stringify(q));
+}
+function ch(id,d){const before=isW();q[id]=Math.max(0,(q[id]||0)+d);if(!q[id])delete q[id];if(!before&&isW())toast("مبروك، دلوقتي بتاخد سعر الجملة");render()}
+function zoom(id){$("lbImg").src="img/"+id+".jpg";$("lb").classList.add("show")}
+function lines(){return P.filter(p=>q[p.id]).map(p=>({p,n:q[p.id]}))}
+function openSheet(){
+ const L=lines();
+ $("sheet").innerHTML=`<h3>مراجعة الطلب <button class="x" onclick="closeAll()">×</button></h3>
+ ${L.map(l=>`<div class="line"><img src="img/${l.p.id}.jpg"><div><b>S-101 ${l.p.n}</b><br><span>${l.n} قطعة × ${unit()} ج.م</span></div><b>${fmt(l.n*unit())}</b></div>`).join("")}
+ <div class="tot"><span>الإجمالي (${totalQty()} قطعة) ${isW()?'<span class="tagm">جملة</span>':""}</span><b>${fmt(totalQty()*unit())}</b></div>
+ <div class="form">
+  <div class="two"><input id="fn" placeholder="الاسم"><input id="fs" placeholder="اسم المحل (للتجار)"></div>
+  <input id="fp" placeholder="رقم الموبايل" inputmode="tel">
+  <div class="two"><select id="fg"><option>الإسكندرية</option><option>القاهرة</option><option>الجيزة</option><option>البحيرة</option><option>الغربية</option><option>الدقهلية</option><option>الشرقية</option><option>محافظة تانية</option></select><input id="fa" placeholder="العنوان"></div>
+  <textarea id="fx" rows="2" placeholder="ملاحظات (اختياري)"></textarea>
+ </div>
+ <button class="btn full" onclick="send()">تأكيد الطلب</button>`;
+ $("sheet").classList.add("show");$("ov").classList.add("show");
+}
+function send(){
+ const n=$("fn").value.trim(),ph=$("fp").value.trim(),a=$("fa").value.trim();
+ if(!n||!a){toast("اكتب الاسم والعنوان");return}
+ if(!/^01[0125][0-9]{8}$/.test(ph)){toast("رقم الموبايل لازم 11 رقم ويبدأ بـ 01");return}
+ const id="SB-"+Math.floor(1000+Math.random()*9000), s=$("fs").value.trim(), x=$("fx").value.trim();
+ const body=lines().map(l=>`- S-101 ${l.p.n}: ${l.n} قطعة`).join("\n");
+ const msg=`طلب جديد ${id} (${isW()?"جملة":"قطاعي"})\n${body}\nالعدد: ${totalQty()} قطعة\nالإجمالي: ${totalQty()*unit()} ج.م\nالاسم: ${n}${s?"\nالمحل: "+s:""}\nالموبايل: ${ph}\nالعنوان: ${$("fg").value} - ${a}${x?"\nملاحظات: "+x:""}`;
+ $("sheet").innerHTML=`<div class="done"><div class="ck">✓</div><h3>طلبك جاهز يا ${n}</h3><p style="color:var(--muted)">دوس على الزرار تحت عشان الطلب يوصل المصنع على الواتساب.</p><div class="onum">${id}</div>
+ <a class="btn full wa" target="_blank" href="https://wa.me/${WA}?text=${encodeURIComponent(msg)}" onclick="q={};render();setTimeout(closeAll,400)">ابعت الطلب للمصنع على واتساب</a></div>`;
+}
+function closeAll(){$("sheet").classList.remove("show");$("ov").classList.remove("show")}
+function toast(t){$("toast").textContent=t;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2000)}
+$("heroSw").innerHTML=P.map((p,i)=>`<span class="dot ${i?"":"on"}" style="background:${p.c}" onclick="hero(${i})"></span>`).join("");
+function hero(i){$("heroImg").src="img/"+P[i].id+".jpg";document.querySelectorAll(".dot").forEach((d,k)=>d.classList.toggle("on",k===i))}
+let hi=0;setInterval(()=>{hi=(hi+1)%P.length;hero(hi)},3500);
+$("waTop").href="https://wa.me/"+WA+"?text="+encodeURIComponent("أهلاً، عايز أسأل عن أسعار الجملة");
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeAll();$("lb").classList.remove("show")}});
+render();
+</script>
+</body>
+</html>
